@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "JianCareer 简职",
+    "description": "扩展名称"
+  },
+  "extShortName": {
+    "message": "简职",
+    "description": "扩展短名称"
+  },
+  "extDescription": {
+    "message": "智能简历填写助手，一键填充求职信息，提升求职效率",
+    "description": "扩展描述"
+  },
+  "actionTitle": {
+    "message": "JianCareer 简职 - 智能求职助手",
+    "description": "工具栏按钮标题"
+  }
+}

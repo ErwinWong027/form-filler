@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "JianCareer",
+    "description": "Extension name"
+  },
+  "extShortName": {
+    "message": "JianCareer",
+    "description": "Extension short name"
+  },
+  "extDescription": {
+    "message": "Smart resume autofill assistant, one-click form filling for job applications",
+    "description": "Extension description"
+  },
+  "actionTitle": {
+    "message": "JianCareer - Smart Job Application Assistant",
+    "description": "Toolbar button title"
+  }
+}
